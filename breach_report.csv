@@ -1,0 +1,18 @@
+Timestamp,Threat Level,Final Entropy,Action Taken,Status
+2026-11-14 19:45:57,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-11-19 12:01:14,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-11-19 12:02:10,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-11-19 16:17:21,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-11-19 16:18:59,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-11-19 16:19:16,CRITICAL,7.74,Process Killed & Target Isolated,Neutralized
+2026-11-19 16:20:58,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-11-19 16:21:41,CRITICAL,7.74,Process Killed & Target Isolated,Neutralized
+2026-11-19 16:55:03,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-11-19 17:00:01,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-11-19 17:02:26,CRITICAL,7.74,Process Killed & Target Isolated,Neutralized
+2026-11-21 14:06:28,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-11-21 14:08:24,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-12-09 13:02:27,CRITICAL,7.74,Process Killed & Target Isolated,Neutralized
+2026-12-09 13:03:40,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-12-09 13:20:10,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
+2026-12-09 15:14:58,CRITICAL,7.75,Process Killed & Target Isolated,Neutralized
